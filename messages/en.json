@@ -1,0 +1,16 @@
+{
+  "landing": {
+    "title": "Lahza",
+    "tagline": "Appointments, queue, and payments for your clinic — in one place.",
+    "cta": "Get started"
+  },
+  "common": {
+    "language": "Language",
+    "theme": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "english": "English",
+    "arabic": "العربية"
+  }
+}
